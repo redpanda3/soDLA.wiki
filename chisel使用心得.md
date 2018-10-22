@@ -1,0 +1,15 @@
+1. 大的module预先定义IO Bundle，像这样
+
+
+
+class abcIO extends Bundle {
+val a = Input(Bool())
+val b = Input(Bool())
+val c = Output(Bool())
+}
+class abc extends Module {
+val io = IO(new abcIO)
+
+io.c := io.a & io.b
+}
+
