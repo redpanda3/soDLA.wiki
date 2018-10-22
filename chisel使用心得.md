@@ -1,5 +1,6 @@
-1. 大的module预先定义IO Bundle，像这样
+### 1. 预先定义IO Bundle
 
+如果module比较大，要预先定义IO Bundle，像这样
 
 ```scala
 class abcIO extends Bundle {
