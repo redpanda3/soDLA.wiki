@@ -1,6 +1,6 @@
-###clock的习惯
+### clock的习惯
 
-clock的信号相关信号：
+clock的相关信号：
 
 clk，reset, enable power gating。这里reset一般是零触发。
 
