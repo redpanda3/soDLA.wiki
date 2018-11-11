@@ -8,7 +8,7 @@ clk，reset, enable power gating。这里reset一般是零触发。
 
 什么时候添加reset? 
 
-在nvdla1的版本里，reset信号一般只在valid或是enable相关的信号中，而不是在data或是address相关的信号中，我猜是为了节省space？
+在nvdla1的版本里，reset信号一般只在valid或是enable相关的信号中，而不是在data或是address相关的信号中。
 
 而在v2版本里，分为两种情况，一种是retime，这种情况默认不要reset的。另一种情况是flop，这种情况一律默认加reset，如果是-norst，那就是不要的。
 
