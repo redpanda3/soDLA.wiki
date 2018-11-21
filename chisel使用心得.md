@@ -403,4 +403,21 @@ endmodule
 
 这里还有一种常见的错误是已经预先定义了Reg(), 后边再次一个:=RegNext(), 这时候会变成两个delay的。
 
+### 3. 杂七杂八 11/21/2018
+
+自定义时钟的时候，要用RawModule，而不是Module。
+
+下降触发的时候，用with((!io.your_clock.asUInt.toBool).asClock)。
+
+当判断位宽小的信号 === 位宽大的信号，firrtl会自动进行位宽补齐判断。例如 "b1".asUInt(2.W) === "b1".asUInt(3.W), 此时firrtl自动补齐一位进行判断。
+
+两种计算形式，UInt域计算和SInt域计算，它们之间不能混合计算。
+
+代码写得越精简，写出bug的几率越小（4-7行一个bug，很正常）。
+
+
+
+
+
+
 
