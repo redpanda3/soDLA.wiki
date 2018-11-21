@@ -14,4 +14,7 @@ clk，reset, enable power gating。这里reset一般是零触发。
 
 总结一下，如果是data信号，一律不要加reset。address信号，可以加或不加。enable或valid信号，一律加reset。
 
-以上只是猜测，欢迎讨论。
+
+### 2. ping-pong register
+
+ping-pong reg 有两个dual和一个single构成，dual和single的作用都是给定一个地址的offset，返回一个设置功能的data（nvdla1和nvdla2的解码格式有点不同，要注意）。现在还在写，感觉它的出现频率特别多。
