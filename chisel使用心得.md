@@ -415,6 +415,8 @@ endmodule
 
 代码写得越精简，写出bug的几率越小（4-7行一个bug，很正常）。
 
+定义memory的时候，不能在RawModule下。
+
 
 
 
